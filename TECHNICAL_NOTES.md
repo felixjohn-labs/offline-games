@@ -2,7 +2,7 @@
 
 
 
-Independent developer running multi-day autonomous engineering loops on game systems. The current testbed is a suite of 8 offline mobile games, each shipped as a single self-contained HTML5 file: no network calls, no external assets, playable from a local file.
+Independent developer running multi-day autonomous engineering loops on game systems. The current testbed is a suite of 8 offline mobile games, each built as a single self-contained HTML5 file: no network calls, no external assets, playable from a local file.
 
 ## What exists
 
@@ -21,12 +21,12 @@ The four puzzle titles total **648 levels, each machine-verified as solvable (64
 
 ## Verification harness
 
-Every model-generated change is scored before it ships:
+Every model-generated change is scored before it is accepted:
 
 - **Solvability proofs** for every puzzle level (search-based, not sampled playthroughs)
 - **Dual-viewport runtime checks** at 390×844 and 360×780 with zero-error gates
 - **Static validation** of each single-file build (57/57 checks passing on the current release)
-- **Budget accounting** per run, reconciled against provider usage
+- **Budget accounting** per run, with headroom reserved for unrecorded calls
 
 ## Failure modes observed in long-horizon loops
 
