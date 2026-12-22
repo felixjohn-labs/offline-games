@@ -6,16 +6,16 @@ Independent developer running multi-day autonomous engineering loops on game sys
 
 ## What exists
 
-| # | System | Scale |
-|---|---|---|
-| 49 | Light-reflection puzzle | 174 levels / 28 chapters, unique-solution verified |
-| 50 | Sliding-block puzzle | 170 boards / 27 volumes, BFS hints |
-| 51 | Gear-train puzzle | 146 levels / 24 layers, meshing verified, equal-diameter reversal mechanic |
-| 52 | Turn-based exploration RPG | 138 spirits, 126 artifacts, 120 encounters, 42 side quests |
-| 53 | Downhill skiing | 111 courses, 61 upgrades, 12 championships |
-| 54 | Two-character cooperative puzzle | 158 levels / 21 chapters, path-verified |
-| 55 | Air-traffic control simulation | 110 airspaces, 25 compound incident types |
-| 56 | Ruin-expedition game | 33 ruins / 99 floors, 204 collectibles |
+| System | Scale |
+|---|---|
+| Light-reflection puzzle | 174 levels / 28 chapters, solvability verified |
+| Sliding-block puzzle | 170 boards / 27 volumes, BFS hints |
+| Gear-train puzzle | 146 levels / 24 layers, meshing verified, equal-diameter reversal mechanic |
+| Turn-based exploration RPG | 138 spirits, 126 artifacts, 120 encounters, 42 side quests |
+| Downhill skiing | 111 courses, 61 upgrades, 12 championships |
+| Two-character cooperative puzzle | 158 levels / 21 chapters, path-verified |
+| Air-traffic control simulation | 110 airspaces, 25 compound incident types |
+| Ruin-expedition game | 33 ruins / 99 floors, 204 collectibles |
 
 The four puzzle titles total **648 levels, each machine-verified as solvable (648/648)**.
 
